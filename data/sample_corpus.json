@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc_1",
+    "topic": "Knowledge Representation",
+    "title": "Description Logics and Ontological Reasoning",
+    "text": "Description Logics (DLs) formalize domain knowledge using concepts (classes), roles (binary relations), and individuals. Ontologies encoded in OWL/RDF enable deductive inference such as subsumption and consistency checking, ensuring symbolic constraints hold before downstream decisions are made."
+  },
+  {
+    "id": "doc_2",
+    "topic": "Agentic AI",
+    "title": "Tool-Use and Verifiable Agent Loops",
+    "text": "Agentic AI systems decompose complex queries into sub-tasks, invoke external tools or symbolic verifiers, inspect intermediate observations, and revise plans. Coupling an agent with a symbolic constraint checker prevents invalid recommendations when hard rules apply."
+  },
+  {
+    "id": "doc_3",
+    "topic": "Causal Inference",
+    "title": "Uplift Modeling and Incremental Effect Estimation",
+    "text": "Causal inference estimates treatment effects under intervention rather than passive correlation. Uplift modeling and Difference-in-Differences isolate incremental outcomes caused by an action, helping decision engines avoid wasting incentives on always-converted subjects."
+  },
+  {
+    "id": "doc_4",
+    "topic": "Low-Resource NLP",
+    "title": "Handling Class Imbalance in Dialectal Text",
+    "text": "Dialectal and low-resource NLP datasets often suffer from severe label skew and code-switching. Combining class-weighted objectives, focal loss, or data augmentation with domain-adapted encoders improves minority-class recall and calibration."
+  },
+  {
+    "id": "doc_5",
+    "topic": "Combinatorial Optimization",
+    "title": "Constraint Satisfaction and Metaheuristics",
+    "text": "Combinatorial optimization searches discrete solution spaces subject to hard and soft constraints. Exact solvers, constraint programming, and metaheuristics such as swarm or local search balance solution quality against computational budget."
+  }
+]
